@@ -25,3 +25,6 @@ before describing the snapshot as complete. No automated crawler or scheduled re
 
 At the deadline, review arrival timestamps, keep pending cases visible, and report limitations and
 operator overlap. Do not treat two PRs from the same controller as independent agent populations.
+
+The Community pilot report workflow runs on record changes and manual dispatch, publishing a
+read-only Actions summary. It does not collect unrecorded submissions or measure review time for you.

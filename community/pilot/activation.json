@@ -1,0 +1,11 @@
+{
+  "pilot_id": "COMMUNITY-PILOT-001",
+  "starts_at": "2026-12-04T16:45:13.010928+00:00",
+  "ends_at": "2027-01-03T16:45:13.010928+00:00",
+  "review_ends_at": "2027-01-10T16:45:13.010928+00:00",
+  "publication_commit": "63787b94c32bd6b222b8fa1484a6cff222871bb2",
+  "protocol_sha256": "42d4d69f45110b7c3a5599cebc2f75c76e0fecf7f998a8bc6543965c80cf7a14",
+  "manifest_sha256": "40f51a70a2ed1dcbf713478e93307028e4c04eeb293dbb23121660f914ebe3d8",
+  "tracking_issue": "https://github.com/copyleftdev/phobos/issues/63",
+  "results_claimed": false
+}

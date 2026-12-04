@@ -15,6 +15,7 @@ hypothesis and experiment issues link to that work without duplicating its norma
 | H001–H010 | Hypothesis registration/evaluation tracking; no assumed positive result |
 | G0–G8 | Evidence-review issues, independent of task completion |
 | EXP-001 | Protocol/experiment issue with freeze and access prerequisites |
+| Community pilot | Secondary challenge issues, disclosed allocation and review-effort records |
 | RFC/ADR changes | Pull request linking affected IDs, decision and evidence |
 | Counterexample | Defect issue preserving failing case and qualification impact |
 
@@ -77,3 +78,11 @@ retain the `phobos-plan:KEY` marker and record the returned issue identity befor
 
 The roadmap is intentionally unscheduled: no dates were inferred from milestone numbers. Gate and
 hypothesis issues need an explicit scoped disposition, including negative or inconclusive results.
+
+## Community pilot extension
+
+COMMUNITY-PILOT-001 and C01–C08 add nine tracked issues without changing the 51 primary requirement
+owners. The Community challenges view uses `pilot:community-001`. `agent-ready` is applied only to
+the four explicit-invitation tasks; `good first issue` is limited to the four starter fixture tasks.
+The remote audit checks this allocation as well as the original graph. Run `make pilot-check` for
+allocation/ledger validation and `make pilot-report` for the recorded-evidence snapshot.

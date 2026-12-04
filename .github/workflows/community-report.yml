@@ -1,0 +1,36 @@
+name: Community pilot report
+on:
+  push:
+    branches: [main]
+    paths:
+      - community/pilot/**
+      - tools/pilot.py
+      - .github/workflows/community-report.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recorded-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - name: Validate recorded pilot evidence
+        run: python3 tools/pilot.py check
+      - name: Summarize recorded evidence
+        run: |
+          python3 tools/pilot.py report > pilot-report.json
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          report = Path('pilot-report.json').read_text()
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
+              output.write('# Community pilot: recorded evidence only\n\n')
+              output.write('This is not a census of GitHub activity or a claim of agent autonomy.\n\n')
+              output.write('```json\n' + report + '\n```\n')
+          PY
