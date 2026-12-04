@@ -17,3 +17,10 @@ not grant an open-source license.
 An implementation issue closes with its acceptance evidence. A decision closes with an inspectable
 resolution. A gate closes with an explicit scoped verdict and reviewer. Protected holdout access
 always requires the separate human authorization specified by the protocol.
+
+## Community challenges
+
+Start with [Find the counterexample](community/README.md). Humans and owner-authorized agents
+use the same acceptance criteria. Work on one bounded task, disclose assistance/discovery when
+known, and use unknown rather than inventing provenance. Run `make pilot-check` as well as the
+existing checks. The invitation is not permission to change frozen research policies.

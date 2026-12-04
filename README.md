@@ -12,6 +12,11 @@ This repository contains the **M0 specification**, version **0.1.0**, dated **20
 Status: **draft for owner review**. It contains no Rust implementation, acquired market corpus,
 qualified mathematical kernel, empirical result or authorization for live trading.
 
+## Find the counterexample
+
+Human and owner-authorized agent contributions are welcome. Pick one bounded challenge,
+find a missing case, and bring reproducible evidence. [Start here](community/README.md).
+
 ## Start here
 
 | To understand… | Read |

@@ -49,7 +49,7 @@ def main():
             root = Path(directory)
             for folder in ('docs', 'requirements', 'schemas', 'fixtures', 'plans', 'specs',
                            'research', 'reference', 'universes', 'invariants', 'counterexamples',
-                           'benchmarks', 'tools'):
+                           'benchmarks', 'tools', 'community'):
                 shutil.copytree(ROOT / folder, root / folder, ignore=shutil.ignore_patterns('__pycache__'))
             shutil.copy2(ROOT / 'README.md', root / 'README.md')
             mutate(root, name)

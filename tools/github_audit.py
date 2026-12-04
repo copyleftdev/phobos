@@ -14,6 +14,7 @@ def pages(endpoint):
 
 def audit():
     plan=json.loads((ROOT/'plans/github/plan.json').read_text());state=load();repo=plan['repository']
+    pilot={t['id']:t for t in json.loads((ROOT/'community/pilot/manifest.json').read_text())['tasks']}
     issues=pages(f'repos/{repo}/issues?state=all');issues=[i for i in issues if 'pull_request' not in i]
     bynumber={i['number']:i for i in issues};errors=[];parents=deps=0
     def need(condition,message):
@@ -31,6 +32,11 @@ def audit():
         need(remote['milestone'] is not None and remote['milestone']['number']==state['milestones'][item['milestone']]['number'],f'{key}: milestone drift')
         labels={x['name'] for x in remote['labels']}
         need({'spec:tracked','kind:'+item['kind'],'area:'+item['area']}<=labels,f'{key}: labels drift')
+        if key in pilot:
+            task=pilot[key]
+            need('pilot:community-001' in labels and 'help wanted' in labels,f'{key}: missing discovery labels')
+            need(('agent-ready' in labels)==(task['arm']=='explicit-invitation'),f'{key}: invitation allocation drift')
+            need(('good first issue' in labels)==task['starter'],f'{key}: starter label drift')
         for requirement in item['requirements']:need(f'**{requirement}**' in remote['body'],f'{key}: missing {requirement}')
         if item['kind']=='epic':
             children=pages(f'repos/{repo}/issues/{local["number"]}/sub_issues')
@@ -48,7 +54,7 @@ def audit():
         cursor=page['pageInfo']['endCursor']
     need(project['public'],'Project not public')
     need(repo in [r['nameWithOwner'] for r in project['repositories']['nodes']],'Repository not linked')
-    expectedviews={'Delivery','Decisions','Research evidence','Milestone roadmap'}
+    expectedviews={'Delivery','Decisions','Research evidence','Milestone roadmap','Community challenges'}
     need(expectedviews<={v['name'] for v in project['views']['nodes']},'Missing focused views')
     bynode={i['content']['id']:i for i in project_items if i.get('content')}
     for item in plan['items']:

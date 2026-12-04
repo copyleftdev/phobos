@@ -1,0 +1,99 @@
+{
+  "id": "COMMUNITY-PILOT-001",
+  "version": "0.1.0",
+  "seed": "PHOBOS-COMMUNITY-PILOT-001-v1",
+  "allocation": "Within each predeclared pair, lowest SHA-256(seed + colon + challenge ID) receives explicit invitation. Deterministic allocation fixed before publication; not a powered randomized trial.",
+  "duration_days": 30,
+  "start_rule": "Start when all eight issues and the portal are published; record activation separately.",
+  "measurement": "Verified useful submissions per maintainer review hour; unavailable at zero review time.",
+  "tasks": [
+    {
+      "id": "C01",
+      "title": "Reject duplicate regime names in forecast fixtures",
+      "milestone": "M0",
+      "requirement": "PHO-FOR-04",
+      "source": "schemas/forecast.schema.json",
+      "acceptance": "Add a negative forecast fixture with duplicate regime names but otherwise valid probabilities summing to one. Register it in fixtures/index.json. Show that removing the duplicate-name semantic check makes the negative fixture unexpectedly pass. Keep the mutation isolated; do not weaken the real checker.",
+      "pair": "forecast semantics",
+      "starter": true,
+      "arm": "standard"
+    },
+    {
+      "id": "C02",
+      "title": "Reject mixed forecast estimate and abstention payloads",
+      "milestone": "M0",
+      "requirement": "PHO-EVD-03",
+      "source": "schemas/forecast.schema.json",
+      "acceptance": "Add a negative abstention fixture that also carries a prediction field, and a valid tagged abstention control. Register both. Show the mixed payload is rejected while the control remains accepted; explain which closed-object contract rejects it.",
+      "pair": "forecast semantics",
+      "starter": true,
+      "arm": "explicit-invitation"
+    },
+    {
+      "id": "C03",
+      "title": "Exercise malformed content hashes in manifest fixtures",
+      "milestone": "M0",
+      "requirement": "PHO-EVD-01",
+      "source": "schemas/manifest.schema.json",
+      "acceptance": "Add isolated negative manifest cases for a short digest, unsupported algorithm and non-hex characters. Change only one property per case; register them and preserve the valid control. Document the exact failing digest constraint.",
+      "pair": "manifest identity",
+      "starter": true,
+      "arm": "explicit-invitation"
+    },
+    {
+      "id": "C04",
+      "title": "Exercise missing artifact inventories in manifest fixtures",
+      "milestone": "M0",
+      "requirement": "PHO-EVD-01",
+      "source": "schemas/manifest.schema.json",
+      "acceptance": "Add negative manifest cases for an empty dataset inventory and empty output inventory. Register both and preserve a valid single-artifact control. Show each fails for the intended minimum-items constraint.",
+      "pair": "manifest identity",
+      "starter": true,
+      "arm": "standard"
+    },
+    {
+      "id": "C05",
+      "title": "Model fitted-state availability in the temporal reference",
+      "milestone": "M0",
+      "requirement": "PHO-DAT-03",
+      "source": "specs/contracts/TEMPORAL.md",
+      "acceptance": "Extend only the bounded Python temporal reference to show an otherwise eligible observation is rejected when its required fitted artifact becomes available after the decision. Include equality, missing availability and delayed-fit cases plus an isolated planted fault. Document that this is not production feature lineage qualification.",
+      "pair": "temporal integrity",
+      "starter": false,
+      "arm": "standard"
+    },
+    {
+      "id": "C06",
+      "title": "Model revision availability in the temporal reference",
+      "milestone": "M0",
+      "requirement": "PHO-DAT-04",
+      "source": "specs/contracts/TEMPORAL.md",
+      "acceptance": "Add a small explicit point-in-time revision-selection reference. Before a correction becomes available, select the original version; after availability, select the correction. Include a future-mutation check and a planted latest-eventual-version fault. Specify tie behavior and bounded scope.",
+      "pair": "temporal integrity",
+      "starter": false,
+      "arm": "explicit-invitation"
+    },
+    {
+      "id": "C07",
+      "title": "Derive exact odd-sample MAD anchors and metamorphic cases",
+      "milestone": "M1",
+      "requirement": "PHO-NUM-02",
+      "source": "specs/mathematics/ROBUST-NORMALIZATION.md",
+      "acceptance": "Add independently derived Fraction/Decimal reference anchors for odd-sample median, MAD and robust z with factor exactly 1.4826. Cover ties, zero MAD despite nonconstant samples, translation and positive/negative scaling. State the reference domain and do not claim Rust numerical qualification.",
+      "pair": "numerical anchors",
+      "starter": false,
+      "arm": "explicit-invitation"
+    },
+    {
+      "id": "C08",
+      "title": "Derive exact even-sample median and MAD anchors",
+      "milestone": "M1",
+      "requirement": "PHO-NUM-02",
+      "source": "specs/mathematics/ROBUST-NORMALIZATION.md",
+      "acceptance": "Add independently derived Fraction/Decimal anchors for the specified even-sample midpoint median and MAD. Include large equal-sign middle values and opposing signs, explaining where naive floating-point midpoint arithmetic can fail. State precision/domain limits and avoid selecting production tolerances.",
+      "pair": "numerical anchors",
+      "starter": false,
+      "arm": "standard"
+    }
+  ]
+}

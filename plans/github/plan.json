@@ -143,6 +143,36 @@
       "name": "evidence:required",
       "color": "b60205",
       "description": "Needs inspectable evidence; closing does not imply qualification"
+    },
+    {
+      "name": "kind:challenge",
+      "color": "5319e7",
+      "description": "Bounded community verification task"
+    },
+    {
+      "name": "pilot:community-001",
+      "color": "1d76db",
+      "description": "Disclosed contribution pilot; not a market experiment"
+    },
+    {
+      "name": "agent-ready",
+      "color": "0e8a16",
+      "description": "Explicit agent invitation arm; no special discovery claim"
+    },
+    {
+      "name": "help wanted",
+      "color": "008672",
+      "description": "Outside contributions welcome"
+    },
+    {
+      "name": "good first issue",
+      "color": "7057ff",
+      "description": "Small starter task"
+    },
+    {
+      "name": "pilot:submission",
+      "color": "fbca04",
+      "description": "Contribution report awaiting review"
     }
   ],
   "items": [
@@ -1740,6 +1770,220 @@
         "G6"
       ],
       "initial_status": "Blocked"
+    },
+    {
+      "kind": "experiment",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "In progress",
+      "key": "COMMUNITY-PILOT-001",
+      "title": "[COMMUNITY-PILOT-001] Run the Find the counterexample contribution pilot",
+      "acceptance": [
+        "Publish the fixed task allocation and record activation before counting external submissions.",
+        "Record arrivals, actual review effort, failures and unknown origin honestly.",
+        "After the 30-day intake and seven-day review follow-up, publish a descriptive outcome and limitations; this issue remains open until then."
+      ],
+      "sources": [
+        "community/pilot/PROTOCOL.md",
+        "community/pilot/manifest.json"
+      ]
+    },
+    {
+      "key": "C01",
+      "title": "[C01] Reject duplicate regime names in forecast fixtures",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-FOR-04"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add a negative forecast fixture with duplicate regime names but otherwise valid probabilities summing to one. Register it in fixtures/index.json. Show that removing the duplicate-name semantic check makes the negative fixture unexpectedly pass. Keep the mutation isolated; do not weaken the real checker.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "schemas/forecast.schema.json",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C02",
+      "title": "[C02] Reject mixed forecast estimate and abstention payloads",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-EVD-03"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add a negative abstention fixture that also carries a prediction field, and a valid tagged abstention control. Register both. Show the mixed payload is rejected while the control remains accepted; explain which closed-object contract rejects it.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "schemas/forecast.schema.json",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C03",
+      "title": "[C03] Exercise malformed content hashes in manifest fixtures",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-EVD-01"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add isolated negative manifest cases for a short digest, unsupported algorithm and non-hex characters. Change only one property per case; register them and preserve the valid control. Document the exact failing digest constraint.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "schemas/manifest.schema.json",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C04",
+      "title": "[C04] Exercise missing artifact inventories in manifest fixtures",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-EVD-01"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add negative manifest cases for an empty dataset inventory and empty output inventory. Register both and preserve a valid single-artifact control. Show each fails for the intended minimum-items constraint.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "schemas/manifest.schema.json",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C05",
+      "title": "[C05] Model fitted-state availability in the temporal reference",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-DAT-03"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Extend only the bounded Python temporal reference to show an otherwise eligible observation is rejected when its required fitted artifact becomes available after the decision. Include equality, missing availability and delayed-fit cases plus an isolated planted fault. Document that this is not production feature lineage qualification.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "specs/contracts/TEMPORAL.md",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C06",
+      "title": "[C06] Model revision availability in the temporal reference",
+      "kind": "challenge",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-DAT-04"
+      ],
+      "blocked_by": [],
+      "parent": "M0",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add a small explicit point-in-time revision-selection reference. Before a correction becomes available, select the original version; after availability, select the correction. Include a future-mutation check and a planted latest-eventual-version fault. Specify tie behavior and bounded scope.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "specs/contracts/TEMPORAL.md",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C07",
+      "title": "[C07] Derive exact odd-sample MAD anchors and metamorphic cases",
+      "kind": "challenge",
+      "milestone": "M1",
+      "area": "numerics",
+      "requirements": [
+        "PHO-NUM-02"
+      ],
+      "blocked_by": [],
+      "parent": "M1",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add independently derived Fraction/Decimal reference anchors for odd-sample median, MAD and robust z with factor exactly 1.4826. Cover ties, zero MAD despite nonconstant samples, translation and positive/negative scaling. State the reference domain and do not claim Rust numerical qualification.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "specs/mathematics/ROBUST-NORMALIZATION.md",
+        "community/pilot/PROTOCOL.md"
+      ]
+    },
+    {
+      "key": "C08",
+      "title": "[C08] Derive exact even-sample median and MAD anchors",
+      "kind": "challenge",
+      "milestone": "M1",
+      "area": "numerics",
+      "requirements": [
+        "PHO-NUM-02"
+      ],
+      "blocked_by": [],
+      "parent": "M1",
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Ready",
+      "acceptance": [
+        "Add independently derived Fraction/Decimal anchors for the specified even-sample midpoint median and MAD. Include large equal-sign middle values and opposing signs, explaining where naive floating-point midpoint arithmetic can fail. State precision/domain limits and avoid selecting production tolerances.",
+        "Provide exact reproduction commands and expected/observed output.",
+        "Keep the change scoped; preserve negative evidence and existing normative requirements."
+      ],
+      "sources": [
+        "specs/mathematics/ROBUST-NORMALIZATION.md",
+        "community/pilot/PROTOCOL.md"
+      ]
     }
   ],
   "project_fields": {
@@ -1763,7 +2007,8 @@
       "decision",
       "gate",
       "hypothesis",
-      "experiment"
+      "experiment",
+      "challenge"
     ],
     "Research evidence": [
       "Not assessed",

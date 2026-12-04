@@ -543,6 +543,60 @@
       "node_id": "I_kwDOWG_6SM8AAAABlRkYDQ",
       "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8rW",
       "project_initialized": true
+    },
+    "COMMUNITY-PILOT-001": {
+      "number": 63,
+      "id": 6796811027,
+      "url": "https://github.com/copyleftdev/phobos/issues/63",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8bEw"
+    },
+    "C01": {
+      "number": 64,
+      "id": 6796811455,
+      "url": "https://github.com/copyleftdev/phobos/issues/64",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8cvw"
+    },
+    "C02": {
+      "number": 65,
+      "id": 6796812054,
+      "url": "https://github.com/copyleftdev/phobos/issues/65",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8fFg"
+    },
+    "C03": {
+      "number": 66,
+      "id": 6796812567,
+      "url": "https://github.com/copyleftdev/phobos/issues/66",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8hFw"
+    },
+    "C04": {
+      "number": 67,
+      "id": 6796813088,
+      "url": "https://github.com/copyleftdev/phobos/issues/67",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8jIA"
+    },
+    "C05": {
+      "number": 68,
+      "id": 6796813626,
+      "url": "https://github.com/copyleftdev/phobos/issues/68",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8lOg"
+    },
+    "C06": {
+      "number": 69,
+      "id": 6796814168,
+      "url": "https://github.com/copyleftdev/phobos/issues/69",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8nWA"
+    },
+    "C07": {
+      "number": 70,
+      "id": 6796814596,
+      "url": "https://github.com/copyleftdev/phobos/issues/70",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8pBA"
+    },
+    "C08": {
+      "number": 71,
+      "id": 6796815071,
+      "url": "https://github.com/copyleftdev/phobos/issues/71",
+      "node_id": "I_kwDOWG_6SM8AAAABlR8q3w"
     }
   },
   "project": {

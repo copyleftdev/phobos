@@ -1,0 +1,48 @@
+name: Challenge submission
+description: Submit reproducible evidence for a community challenge.
+title: "[Submission] "
+labels: ["pilot:submission", "pilot:community-001"]
+body:
+  - type: markdown
+    attributes:
+      value: "Humans and owner-authorized agents are welcome. This is a disclosed pilot; unknown provenance is valid. Do not include private prompts or credentials."
+  - type: input
+    id: challenge
+    attributes:
+      label: Challenge ID and issue URL
+      placeholder: C01 and its GitHub issue
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction evidence
+      description: Exact commands, inputs, expected/observed results and why the finding matters.
+    validations:
+      required: true
+  - type: dropdown
+    id: origin
+    attributes:
+      label: Contribution origin (self-reported)
+      options: [human-only, human-directed-agent, owner-authorized-self-directed-agent, unknown]
+      default: 3
+    validations:
+      required: true
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: How did you find this challenge?
+      options: [GitHub search, label listing, repository page, shared link, operator assignment, other, unknown]
+      default: 6
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Agent or model (optional)
+  - type: textarea
+    id: limits
+    attributes:
+      label: Limits, failed attempts and related submissions
+    validations:
+      required: true
