@@ -1,0 +1,1759 @@
+{
+  "version": "0.1.0",
+  "repository": "copyleftdev/phobos",
+  "project_title": "PHOBOS — Research & Qualification",
+  "milestones": [
+    {
+      "id": "M0",
+      "title": "M0 — Research constitution",
+      "description": "PRD, registry, contracts, qualification policy, governance and gates",
+      "exit": "Owner-reviewed protocols and explicit gate policy; unresolved scientific freeze fields tracked"
+    },
+    {
+      "id": "M1",
+      "title": "M1 — Qualified kernel",
+      "description": "Stable operations, robust statistics, probability foundations and independent references",
+      "exit": "Scoped primitives satisfy G0–G2; exact dossiers and environments qualified"
+    },
+    {
+      "id": "M2",
+      "title": "M2 — Data",
+      "description": "Immutable journal, metadata/events, ingestion, manifests, temporal integrity and books",
+      "exit": "Historical replay reproducible with G3 and completeness/eligibility reports"
+    },
+    {
+      "id": "M3",
+      "title": "M3 — Microstructure",
+      "description": "Flow, liquidity, spreads, displacement and pressure/simple baselines",
+      "exit": "Independent feature reproduction and exploratory experiment harness; no alpha claim"
+    },
+    {
+      "id": "M4",
+      "title": "M4 — Behavioral/stochastic",
+      "description": "Hawkes, positioning, regimes and calibration",
+      "exit": "Scoped models pass numerical and statistical diagnostic qualification"
+    },
+    {
+      "id": "M5",
+      "title": "M5 — Deterministic universes",
+      "description": "Participants, exchange, time compression, canaries and faults",
+      "exit": "Known-edge sensitivity, null false-positive control and fault detection with exposure"
+    },
+    {
+      "id": "M6",
+      "title": "M6 — Empirical testing",
+      "description": "Frozen experiments, baseline comparisons, replication and multiplicity",
+      "exit": "Supported, unsupported or inconclusive conclusions through G4/G5"
+    },
+    {
+      "id": "M7",
+      "title": "M7 — Economic qualification",
+      "description": "Costs, fills, impact, capacity, tails and degradation",
+      "exit": "G6 candidate acceptance or retained rejection"
+    },
+    {
+      "id": "M8",
+      "title": "M8 — Prospective evaluation",
+      "description": "Replay/live parity and frozen paper evaluation",
+      "exit": "G7/G8 independent prospective evidence; live deployment remains excluded"
+    }
+  ],
+  "labels": [
+    {
+      "name": "kind:epic",
+      "color": "7057ff",
+      "description": "Work category: epic"
+    },
+    {
+      "name": "kind:delivery",
+      "color": "7057ff",
+      "description": "Work category: delivery"
+    },
+    {
+      "name": "kind:decision",
+      "color": "7057ff",
+      "description": "Work category: decision"
+    },
+    {
+      "name": "kind:gate",
+      "color": "7057ff",
+      "description": "Work category: gate"
+    },
+    {
+      "name": "kind:hypothesis",
+      "color": "7057ff",
+      "description": "Work category: hypothesis"
+    },
+    {
+      "name": "kind:experiment",
+      "color": "7057ff",
+      "description": "Work category: experiment"
+    },
+    {
+      "name": "kind:defect",
+      "color": "7057ff",
+      "description": "Work category: defect"
+    },
+    {
+      "name": "area:data",
+      "color": "0075ca",
+      "description": "Specification domain: data"
+    },
+    {
+      "name": "area:execution",
+      "color": "0075ca",
+      "description": "Specification domain: execution"
+    },
+    {
+      "name": "area:governance",
+      "color": "0075ca",
+      "description": "Specification domain: governance"
+    },
+    {
+      "name": "area:models",
+      "color": "0075ca",
+      "description": "Specification domain: models"
+    },
+    {
+      "name": "area:numerics",
+      "color": "0075ca",
+      "description": "Specification domain: numerics"
+    },
+    {
+      "name": "area:research",
+      "color": "0075ca",
+      "description": "Specification domain: research"
+    },
+    {
+      "name": "area:simulation",
+      "color": "0075ca",
+      "description": "Specification domain: simulation"
+    },
+    {
+      "name": "area:validation",
+      "color": "0075ca",
+      "description": "Specification domain: validation"
+    },
+    {
+      "name": "spec:tracked",
+      "color": "0e8a16",
+      "description": "Stable plan key and spec traceability"
+    },
+    {
+      "name": "evidence:required",
+      "color": "b60205",
+      "description": "Needs inspectable evidence; closing does not imply qualification"
+    }
+  ],
+  "items": [
+    {
+      "key": "M0",
+      "title": "[M0] Research constitution",
+      "kind": "epic",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Owner-reviewed protocols and explicit gate policy; unresolved scientific freeze fields tracked",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P0",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M1",
+      "title": "[M1] Qualified kernel",
+      "kind": "epic",
+      "milestone": "M1",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Scoped primitives satisfy G0–G2; exact dossiers and environments qualified",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M2",
+      "title": "[M2] Data",
+      "kind": "epic",
+      "milestone": "M2",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Historical replay reproducible with G3 and completeness/eligibility reports",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M3",
+      "title": "[M3] Microstructure",
+      "kind": "epic",
+      "milestone": "M3",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Independent feature reproduction and exploratory experiment harness; no alpha claim",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M4",
+      "title": "[M4] Behavioral/stochastic",
+      "kind": "epic",
+      "milestone": "M4",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Scoped models pass numerical and statistical diagnostic qualification",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M5",
+      "title": "[M5] Deterministic universes",
+      "kind": "epic",
+      "milestone": "M5",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Known-edge sensitivity, null false-positive control and fault detection with exposure",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M6",
+      "title": "[M6] Empirical testing",
+      "kind": "epic",
+      "milestone": "M6",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Supported, unsupported or inconclusive conclusions through G4/G5",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M7",
+      "title": "[M7] Economic qualification",
+      "kind": "epic",
+      "milestone": "M7",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "G6 candidate acceptance or retained rejection",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "M8",
+      "title": "[M8] Prospective evaluation",
+      "kind": "epic",
+      "milestone": "M8",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "G7/G8 independent prospective evidence; live deployment remains excluded",
+        "Review child evidence; issue closure alone is not scientific promotion."
+      ],
+      "sources": [
+        "plans/ROADMAP.md"
+      ],
+      "parent": null,
+      "priority": "P2",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "W01",
+      "title": "[W01] Ratify the research constitution and dependency boundaries",
+      "kind": "delivery",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-GOV-01",
+        "PHO-GOV-02",
+        "PHO-GOV-05",
+        "PHO-EVD-04"
+      ],
+      "blocked_by": [],
+      "acceptance": [
+        "Approve scope, normative authority and change-control policy.",
+        "Document library layering and reject excluded dependencies.",
+        "Review agent authority and claim-to-evidence boundaries."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0001-constitution-and-evidence.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [
+        "G0"
+      ],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "W02",
+      "title": "[W02] Specify permanent registries, retained attempts and conclusion lifecycle",
+      "kind": "delivery",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-GOV-03",
+        "PHO-GOV-04",
+        "PHO-GOV-06",
+        "PHO-EVD-02"
+      ],
+      "blocked_by": [],
+      "acceptance": [
+        "Define append-only revisions and failed/aborted attempt retention.",
+        "Define conclusion and gate decision records with evidence identities.",
+        "Specify owner review and failure/inconclusive examples."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0001-constitution-and-evidence.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [
+        "G0"
+      ],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "W03",
+      "title": "[W03] Finalize reproducibility and typed abstention contracts",
+      "kind": "delivery",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [
+        "PHO-EVD-01",
+        "PHO-EVD-03"
+      ],
+      "blocked_by": [
+        "OQ-10"
+      ],
+      "acceptance": [
+        "Complete manifest semantics and hash verification boundaries.",
+        "Define tagged validity outcomes and downstream propagation.",
+        "Record unresolved runtime implementation obligations."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0001-constitution-and-evidence.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [
+        "G0"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W04",
+      "title": "[W04] Qualify the initial primitive dossiers and independent oracles",
+      "kind": "delivery",
+      "milestone": "M1",
+      "area": "numerics",
+      "requirements": [
+        "PHO-NUM-01",
+        "PHO-NUM-02",
+        "PHO-NUM-06"
+      ],
+      "blocked_by": [
+        "W01",
+        "OQ-03",
+        "OQ-04",
+        "OQ-09"
+      ],
+      "acceptance": [
+        "Implement the scoped M1 primitives against frozen dossiers.",
+        "Compare independent references and record precision/conditioning budgets.",
+        "Retain properties, adversarial exposure and mutation evidence."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0002-numerical-qualification.md"
+      ],
+      "parent": "M1",
+      "priority": "P1",
+      "gates": [
+        "G1"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W05",
+      "title": "[W05] Implement checked financial types and numerical invalidity",
+      "kind": "delivery",
+      "milestone": "M1",
+      "area": "numerics",
+      "requirements": [
+        "PHO-NUM-03",
+        "PHO-NUM-04"
+      ],
+      "blocked_by": [
+        "W03",
+        "OQ-03"
+      ],
+      "acceptance": [
+        "Encode price/quantity/asset units and checked scale/rounding rules.",
+        "Exercise overflow, nonfinite, missing and zero-dispersion cases.",
+        "Keep numerical validity separate from economic qualification."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0002-numerical-qualification.md"
+      ],
+      "parent": "M1",
+      "priority": "P1",
+      "gates": [
+        "G1"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W06",
+      "title": "[W06] Qualify deterministic reductions and random stream allocation",
+      "kind": "delivery",
+      "milestone": "M1",
+      "area": "numerics",
+      "requirements": [
+        "PHO-NUM-05"
+      ],
+      "blocked_by": [
+        "OQ-03"
+      ],
+      "acceptance": [
+        "Pin numerical environment, FMA/SIMD and reduction ordering.",
+        "Define reproducible per-purpose random substreams.",
+        "Report D1/D2/D3 evidence separately."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0002-numerical-qualification.md"
+      ],
+      "parent": "M1",
+      "priority": "P1",
+      "gates": [
+        "G1"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W07",
+      "title": "[W07] Build immutable acquisition and canonical event stores",
+      "kind": "delivery",
+      "milestone": "M2",
+      "area": "data",
+      "requirements": [
+        "PHO-DAT-01",
+        "PHO-DAT-02"
+      ],
+      "blocked_by": [
+        "W03",
+        "OQ-01",
+        "OQ-02",
+        "OQ-10"
+      ],
+      "acceptance": [
+        "Preserve provider bytes, licensing and acquisition metadata.",
+        "Version events and trace every normalization to immutable input.",
+        "Demonstrate interrupted-write recovery and correction lineage."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0003-data-and-temporal-integrity.md"
+      ],
+      "parent": "M2",
+      "priority": "P2",
+      "gates": [
+        "G3"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W08",
+      "title": "[W08] Enforce point-in-time eligibility and deterministic replay order",
+      "kind": "delivery",
+      "milestone": "M2",
+      "area": "data",
+      "requirements": [
+        "PHO-DAT-03",
+        "PHO-DAT-04",
+        "PHO-DAT-05"
+      ],
+      "blocked_by": [
+        "W07",
+        "W06"
+      ],
+      "acceptance": [
+        "Implement transitive availability including fitted state and revisions.",
+        "Pin tie-breaking and source-sequence conflict policy.",
+        "Mutate future records and prove unchanged earlier decisions."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0003-data-and-temporal-integrity.md"
+      ],
+      "parent": "M2",
+      "priority": "P2",
+      "gates": [
+        "G3"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W09",
+      "title": "[W09] Qualify book reconstruction, completeness and dataset eligibility",
+      "kind": "delivery",
+      "milestone": "M2",
+      "area": "data",
+      "requirements": [
+        "PHO-DAT-06",
+        "PHO-DAT-07",
+        "PHO-DAT-08"
+      ],
+      "blocked_by": [
+        "W07",
+        "W08"
+      ],
+      "acceptance": [
+        "Detect gaps, conflicting duplicates and invalid books.",
+        "Require documented resynchronization before re-eligibility.",
+        "Report channel completeness and separate research/replay/execution uses."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0003-data-and-temporal-integrity.md"
+      ],
+      "parent": "M2",
+      "priority": "P2",
+      "gates": [
+        "G3"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W10",
+      "title": "[W10] Implement causal microstructure features and signed-pressure baseline",
+      "kind": "delivery",
+      "milestone": "M3",
+      "area": "research",
+      "requirements": [
+        "PHO-FOR-01",
+        "PHO-FOR-02",
+        "PHO-FOR-03"
+      ],
+      "blocked_by": [
+        "W04",
+        "W05",
+        "W08",
+        "W09",
+        "OQ-05"
+      ],
+      "acceptance": [
+        "Pin feature units, signs, windows, missingness and lineage.",
+        "Verify robust normalization against independent anchors.",
+        "Fit weights/scalers only on eligible training folds."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0004-features-and-forecasting.md"
+      ],
+      "parent": "M3",
+      "priority": "P2",
+      "gates": [
+        "G4"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W11",
+      "title": "[W11] Implement probabilistic forecast contracts and fair baseline comparisons",
+      "kind": "delivery",
+      "milestone": "M3",
+      "area": "research",
+      "requirements": [
+        "PHO-FOR-04",
+        "PHO-FOR-05",
+        "PHO-FOR-06"
+      ],
+      "blocked_by": [
+        "W10"
+      ],
+      "acceptance": [
+        "Return target, uncertainty, state posterior, freshness, OOD and validity.",
+        "Support filtered state semantics without future smoothing.",
+        "Compare advanced candidates on paired coverage against frozen baselines."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0004-features-and-forecasting.md"
+      ],
+      "parent": "M3",
+      "priority": "P2",
+      "gates": [
+        "G4"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W12",
+      "title": "[W12] Qualify Hawkes likelihood, branching stability and diagnostics",
+      "kind": "delivery",
+      "milestone": "M4",
+      "area": "models",
+      "requirements": [
+        "PHO-MOD-01",
+        "PHO-MOD-02",
+        "PHO-MOD-03"
+      ],
+      "blocked_by": [
+        "W04",
+        "W09",
+        "W11"
+      ],
+      "acceptance": [
+        "Specify marked kernels, units, observation boundaries and missing feed policy.",
+        "Validate analytic likelihood integrals and stationarity constraints.",
+        "Retain convergence, identifiability and residual diagnostics."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0005-behavioral-and-stochastic-models.md"
+      ],
+      "parent": "M4",
+      "priority": "P2",
+      "gates": [
+        "G2"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W13",
+      "title": "[W13] Design controlled asymmetry, regime and cross-market comparisons",
+      "kind": "delivery",
+      "milestone": "M4",
+      "area": "models",
+      "requirements": [
+        "PHO-MOD-04"
+      ],
+      "blocked_by": [
+        "W11",
+        "OQ-06"
+      ],
+      "acceptance": [
+        "Predefine observable-state and common-factor baselines.",
+        "Control clock alignment, information availability and shock scale.",
+        "Justify each dependence estimator with a named hypothesis."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0005-behavioral-and-stochastic-models.md"
+      ],
+      "parent": "M4",
+      "priority": "P2",
+      "gates": [
+        "G2"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W14",
+      "title": "[W14] Build deterministic scheduler, simulation modes and canary universes",
+      "kind": "delivery",
+      "milestone": "M5",
+      "area": "simulation",
+      "requirements": [
+        "PHO-SIM-01",
+        "PHO-SIM-02",
+        "PHO-SIM-03"
+      ],
+      "blocked_by": [
+        "W06",
+        "W08"
+      ],
+      "acceptance": [
+        "Version mode, participants, exchange rules and stream allocation.",
+        "Exercise U001–U012 plus an explicit known-edge positive canary.",
+        "Record hazard exposure and calibrated null/positive detector behavior."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0006-deterministic-simulation.md"
+      ],
+      "parent": "M5",
+      "priority": "P2",
+      "gates": [
+        "G2"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W15",
+      "title": "[W15] Implement conservative replay fills and conserving ledgers",
+      "kind": "delivery",
+      "milestone": "M5",
+      "area": "simulation",
+      "requirements": [
+        "PHO-SIM-04",
+        "PHO-SIM-05"
+      ],
+      "blocked_by": [
+        "W05",
+        "W09",
+        "OQ-07"
+      ],
+      "acceptance": [
+        "Separate hypothetical execution from recorded market formation.",
+        "Represent unknown queue position and partial fills explicitly.",
+        "Reconcile per-asset ledger flows and retain fee/overflow fault cases."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0006-deterministic-simulation.md"
+      ],
+      "parent": "M5",
+      "priority": "P2",
+      "gates": [
+        "G2"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W16",
+      "title": "[W16] Enforce frozen protocols, protected holdouts and temporal partitions",
+      "kind": "delivery",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [
+        "PHO-EXP-01",
+        "PHO-EXP-02",
+        "PHO-EXP-04"
+      ],
+      "blocked_by": [
+        "W02",
+        "W08",
+        "OQ-05",
+        "OQ-06",
+        "OQ-07",
+        "OQ-08"
+      ],
+      "acceptance": [
+        "Bind completed protocol and authorization to immutable hashes.",
+        "Purge overlapping labels and test embargo boundaries.",
+        "Retain interrupted access and retire repeated confirmatory holdouts."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0007-experimental-validity.md"
+      ],
+      "parent": "M6",
+      "priority": "P2",
+      "gates": [
+        "G4"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W17",
+      "title": "[W17] Validate inference, power, controls and full-result reporting",
+      "kind": "delivery",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [
+        "PHO-EXP-03",
+        "PHO-EXP-05",
+        "PHO-EXP-06"
+      ],
+      "blocked_by": [
+        "W11",
+        "W14",
+        "W16",
+        "OQ-06"
+      ],
+      "acceptance": [
+        "Freeze test family, uncertainty method and minimum meaningful effects.",
+        "Measure synthetic coverage and false-positive behavior.",
+        "Report all attempts, subgroups, failures, calibration and inconclusive outcomes."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0007-experimental-validity.md"
+      ],
+      "parent": "M6",
+      "priority": "P2",
+      "gates": [
+        "G4"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W18",
+      "title": "[W18] Establish independent replication and conflict disclosure",
+      "kind": "delivery",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [
+        "PHO-EXP-07"
+      ],
+      "blocked_by": [
+        "OQ-09",
+        "W17"
+      ],
+      "acceptance": [
+        "Name independent reviewer and scope of independence.",
+        "Recompute results with declared code/data/analyst independence.",
+        "Retain disagreement and distinguish replication from a rerun."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0007-experimental-validity.md"
+      ],
+      "parent": "M6",
+      "priority": "P2",
+      "gates": [
+        "G4"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W19",
+      "title": "[W19] Qualify executable costs and cash-flow accounting",
+      "kind": "delivery",
+      "milestone": "M7",
+      "area": "execution",
+      "requirements": [
+        "PHO-ECO-01",
+        "PHO-ECO-02"
+      ],
+      "blocked_by": [
+        "W15",
+        "OQ-07"
+      ],
+      "acceptance": [
+        "Freeze entry/exit, latency, size, fills, financing and failure policies.",
+        "Avoid charging spread/slippage twice.",
+        "Reconcile hand examples and demonstrate execution-trap detection."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0008-economic-qualification.md"
+      ],
+      "parent": "M7",
+      "priority": "P2",
+      "gates": [
+        "G6"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W20",
+      "title": "[W20] Evaluate net expectancy, risk compensation, tails and capacity",
+      "kind": "delivery",
+      "milestone": "M7",
+      "area": "execution",
+      "requirements": [
+        "PHO-ECO-03",
+        "PHO-ECO-04"
+      ],
+      "blocked_by": [
+        "W17",
+        "W18",
+        "W19",
+        "OQ-08"
+      ],
+      "acceptance": [
+        "Compute primary economic confidence bounds under frozen assumptions.",
+        "Evaluate base/adverse costs and risk-adjusted baselines.",
+        "Report tails, drawdown, turnover, capacity and concentration."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0008-economic-qualification.md"
+      ],
+      "parent": "M7",
+      "priority": "P2",
+      "gates": [
+        "G6"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "W21",
+      "title": "[W21] Run frozen prospective paper evaluation with parity and decay monitoring",
+      "kind": "delivery",
+      "milestone": "M8",
+      "area": "execution",
+      "requirements": [
+        "PHO-ECO-05"
+      ],
+      "blocked_by": [
+        "W20",
+        "OQ-12"
+      ],
+      "acceptance": [
+        "Establish replay/live feature parity before prospective evaluation.",
+        "Freeze duration, stopping, calibration and degradation rules.",
+        "Retain independent evidence without enabling live order submission."
+      ],
+      "sources": [
+        "docs/rfcs/RFC-0008-economic-qualification.md"
+      ],
+      "parent": "M8",
+      "priority": "P2",
+      "gates": [
+        "G6"
+      ],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "OQ-01",
+      "title": "[OQ-01] Exact venues, instruments, period and data budget",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Data / owner.",
+        "Identify downstream impact: M2 acquisition and EXP-001 freeze.",
+        "Until resolved: Qualify samples; purchase nothing.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-02",
+      "title": "[OQ-02] Provider terms, retention and redistribution eligibility",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Data / owner.",
+        "Identify downstream impact: Dataset use and publication.",
+        "Until resolved: Preserve eligibility as unknown.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-03",
+      "title": "[OQ-03] Rust toolchain, target, SIMD, FMA and numerical backend",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Numerics.",
+        "Identify downstream impact: M1 qualification.",
+        "Until resolved: No bitwise portability claim.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-04",
+      "title": "[OQ-04] Per-primitive sample minima and error budgets",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Numerics / reviewer.",
+        "Identify downstream impact: G1.",
+        "Until resolved: Dossier remains unqualified.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-05",
+      "title": "[OQ-05] Capitulation trigger, reversal target, sampling and feature windows",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Research.",
+        "Identify downstream impact: EXP-001 freeze.",
+        "Until resolved: Draft definitions only.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-06",
+      "title": "[OQ-06] Episode definition, splits, embargo, test family, power and minimum effect",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Research / reviewer.",
+        "Identify downstream impact: G4 and holdout authorization.",
+        "Until resolved: No confirmatory run.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-07",
+      "title": "[OQ-07] Entry/exit, notional, fee tier, fill rules, latency and adverse costs",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Execution / reviewer.",
+        "Identify downstream impact: G6 and EXP-001 freeze.",
+        "Until resolved: Abstain from executable EV.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-08",
+      "title": "[OQ-08] Calibration, tail-risk, drawdown, capacity and economic thresholds",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Research / execution.",
+        "Identify downstream impact: Promotion.",
+        "Until resolved: No threshold inferred from results.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-09",
+      "title": "[OQ-09] Named independent verifier and replication scope",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Owner.",
+        "Identify downstream impact: G5 and M0 approval.",
+        "Until resolved: Roles remain unassigned.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-10",
+      "title": "[OQ-10] Artifact format limits, canonical hashing and crash-durability profile",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Data / numerics.",
+        "Identify downstream impact: M2 write contracts.",
+        "Until resolved: Draft schemas do not imply interoperability.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-11",
+      "title": "[OQ-11] License and dependency qualification policy",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Owner.",
+        "Identify downstream impact: Distribution and dependency approval.",
+        "Until resolved: No license assigned.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P0",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "OQ-12",
+      "title": "[OQ-12] Prospective duration, stopping and degradation policy",
+      "kind": "decision",
+      "milestone": "M0",
+      "area": "governance",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Record decision, rationale and evidence; accountable role: Research / owner.",
+        "Identify downstream impact: G8.",
+        "Until resolved: No paper-trading claims.",
+        "Update the spec/ADR and obtain the specified owner or independent review."
+      ],
+      "sources": [
+        "docs/decisions/OPEN-QUESTIONS.md"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "G0",
+      "title": "[G0] Formal specification",
+      "kind": "gate",
+      "milestone": "M0",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W01",
+        "W02",
+        "W03",
+        "OQ-09"
+      ],
+      "acceptance": [
+        "Definition, domain, assumptions, error budgets and frozen applicable protocol",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M0",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G1",
+      "title": "[G1] Independent oracle agreement",
+      "kind": "gate",
+      "milestone": "M1",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W04",
+        "W05",
+        "W06"
+      ],
+      "acceptance": [
+        "Independent reference and agreed numerical error evidence",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M1",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G2",
+      "title": "[G2] Properties and mutation checks",
+      "kind": "gate",
+      "milestone": "M1",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W04"
+      ],
+      "acceptance": [
+        "Adversarial properties, relevant killed faults and exposure witnesses",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M1",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G3",
+      "title": "[G3] Provenance and temporal integrity",
+      "kind": "gate",
+      "milestone": "M2",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W07",
+        "W08",
+        "W09"
+      ],
+      "acceptance": [
+        "Immutable lineage, qualified books and future-mutation immunity",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M2",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G4",
+      "title": "[G4] Out-of-sample predictive improvement",
+      "kind": "gate",
+      "milestone": "M6",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W16",
+        "W17"
+      ],
+      "acceptance": [
+        "Frozen endpoints, chronological comparisons and corrected inference",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M6",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G5",
+      "title": "[G5] Robustness and replication",
+      "kind": "gate",
+      "milestone": "M6",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W18"
+      ],
+      "acceptance": [
+        "Independent periods/regimes plus declared independent replication",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M6",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G6",
+      "title": "[G6] Positive executable net expectancy",
+      "kind": "gate",
+      "milestone": "M7",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W20"
+      ],
+      "acceptance": [
+        "Frozen base/adverse costs, positive primary lower confidence bound and risk limits",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M7",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G7",
+      "title": "[G7] Replay/live feature consistency",
+      "kind": "gate",
+      "milestone": "M8",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "W21"
+      ],
+      "acceptance": [
+        "Same causal feature contract over qualified live capture and replay",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M8",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "G8",
+      "title": "[G8] Prospective paper evidence",
+      "kind": "gate",
+      "milestone": "M8",
+      "area": "validation",
+      "requirements": [],
+      "blocked_by": [
+        "G6",
+        "G7",
+        "W21"
+      ],
+      "acceptance": [
+        "Frozen prospective evaluation, calibration/economics and independent review",
+        "Create immutable scope/version-specific evidence and independent review.",
+        "Record pass/fail/blocked/not_run in the authoritative gate evidence; never infer pass from issue state.",
+        "This issue tracks the initial applicable scope; create separate linked assessments for later model/dataset revisions."
+      ],
+      "sources": [
+        "plans/EVAL.md",
+        "requirements/gates.json"
+      ],
+      "parent": "M8",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Blocked"
+    },
+    {
+      "key": "H001",
+      "title": "[H001] Fear-induced dislocation",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Conditional reversal probability increases after extreme selling pressure exhausts.",
+        "Observables: Aggressive selling, order flow, bid depth, volatility, displacement and liquidations.",
+        "Falsification: No incremental improvement beyond volatility- and momentum-adjusted baselines.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P1",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H002",
+      "title": "[H002] Greed-induced overcrowding",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Crowded leveraged positioning predicts downside tail fragility.",
+        "Observables: Funding, basis, open interest, momentum and options skew.",
+        "Falsification: No incremental value beyond volatility and momentum.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H003",
+      "title": "[H003] Liquidation reflexivity",
+      "kind": "hypothesis",
+      "milestone": "M4",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Marked multivariate excitation improves cascade forecasts.",
+        "Observables: Liquidation and transaction point processes with qualified marks.",
+        "Falsification: No out-of-sample improvement over independent or externally driven intensity models.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M4",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H004",
+      "title": "[H004] Liquidity exhaustion",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Joint pressure and replenishment improve on oversold/overbought indicators.",
+        "Observables: Pressure, replenishment, spread and resiliency.",
+        "Falsification: Improvement vanishes after spread, volatility, latency and costs.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H005",
+      "title": "[H005] Behavioral regime persistence",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Latent states have useful distinct transition dynamics.",
+        "Observables: Filtered state posteriors and transition models.",
+        "Falsification: No calibration or economic improvement over observable-state models.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H006",
+      "title": "[H006] Asymmetric behavioral response",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Positive and negative shocks have distinct conditional dynamics.",
+        "Observables: Sign-conditioned shock responses with scale controls.",
+        "Falsification: Asymmetry fails across independent periods, instruments or regimes.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H007",
+      "title": "[H007] Cross-market fear transmission",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Eligible cross-venue/asset information improves forecasts.",
+        "Observables: Point-in-time cross-market pressure and return features.",
+        "Falsification: Relationships disappear after common-factor, synchronization and availability controls.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H008",
+      "title": "[H008] Behavioral alpha decay",
+      "kind": "hypothesis",
+      "milestone": "M7",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Anomaly expectancy or execution quality deteriorates with competition.",
+        "Observables: Rolling expectancy, capacity, crowding and execution measurements.",
+        "Falsification: Deterioration cannot be distinguished from ordinary variation or regime change.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M7",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H009",
+      "title": "[H009] Behavioral versus fundamental repricing",
+      "kind": "hypothesis",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: Liquidity, positioning and catalyst context reduce false contrarian signals.",
+        "Observables: Point-in-time catalyst, liquidity and positioning features.",
+        "Falsification: No improvement over trend, volatility and event baselines.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M6",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "H010",
+      "title": "[H010] Economic survivability",
+      "kind": "hypothesis",
+      "milestone": "M7",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [],
+      "acceptance": [
+        "Claim: A qualified behavioral anomaly survives realistic implementation costs.",
+        "Observables: Forecast-linked fills, financing, latency and impact.",
+        "Falsification: Net performance disappears after spread, fees, funding, slippage, impact, latency and adverse selection.",
+        "Register a mathematical estimand, null, assumptions and frozen protocol before confirmatory testing.",
+        "Retain supported, unsupported or inconclusive disposition and independent evidence."
+      ],
+      "sources": [
+        "research/hypotheses/REGISTRY.md"
+      ],
+      "parent": "M7",
+      "priority": "P3",
+      "gates": [],
+      "initial_status": "Backlog"
+    },
+    {
+      "key": "EXP-001",
+      "title": "[EXP-001] Freeze and evaluate conditional reversal after leveraged capitulation",
+      "kind": "experiment",
+      "milestone": "M6",
+      "area": "research",
+      "requirements": [],
+      "blocked_by": [
+        "G1",
+        "G2",
+        "G3",
+        "W16",
+        "W17",
+        "OQ-01",
+        "OQ-02",
+        "OQ-03",
+        "OQ-04",
+        "OQ-05",
+        "OQ-06",
+        "OQ-07",
+        "OQ-08",
+        "OQ-09",
+        "OQ-10"
+      ],
+      "acceptance": [
+        "Complete every protocol freeze field and power analysis before final holdout access.",
+        "Record explicit human authorization bound to the frozen protocol and holdout.",
+        "Evaluate paired forecast losses and the separate executable economic endpoint.",
+        "Retain controls, all attempts and failures; report supported, unsupported or inconclusive."
+      ],
+      "sources": [
+        "research/experiments/EXP-001/PROTOCOL.md"
+      ],
+      "parent": "M6",
+      "priority": "P1",
+      "gates": [
+        "G4",
+        "G5",
+        "G6"
+      ],
+      "initial_status": "Blocked"
+    }
+  ],
+  "project_fields": {
+    "Status": [
+      "Backlog",
+      "Ready",
+      "In progress",
+      "In review",
+      "Blocked",
+      "Done"
+    ],
+    "Priority": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "Work kind": [
+      "epic",
+      "delivery",
+      "decision",
+      "gate",
+      "hypothesis",
+      "experiment"
+    ],
+    "Research evidence": [
+      "Not assessed",
+      "Blocked",
+      "Under review",
+      "Passed",
+      "Failed",
+      "Inconclusive"
+    ]
+  }
+}

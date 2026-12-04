@@ -1,0 +1,30 @@
+name: Research or evidence review
+description: Register a falsifiable claim or a scoped qualification assessment.
+title: "[Research] "
+labels: ["kind:hypothesis", "evidence:required"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Hypothesis or gate, scope and null
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Protocol, freeze status and falsification criteria
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, uncertainty, failures and independent review
+    validations:
+      required: true
+  - type: checkboxes
+    id: boundaries
+    attributes:
+      label: Research boundaries
+      options:
+        - label: This issue does not authorize protected holdout access or live trading.
+          required: true

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.build/
+.venv/
+datasets/
+
+# Local tools and sensitive artifacts
+.smesh-mcp/
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,68 @@
+{
+  "version": "0.1.0",
+  "gates": [
+    {
+      "id": "G0",
+      "title": "Formal specification",
+      "evidence": "Definition, domain, assumptions, error budgets and frozen applicable protocol",
+      "milestone": "M0/M1",
+      "status": "not_run"
+    },
+    {
+      "id": "G1",
+      "title": "Independent oracle agreement",
+      "evidence": "Independent reference and agreed numerical error evidence",
+      "milestone": "M1",
+      "status": "not_run"
+    },
+    {
+      "id": "G2",
+      "title": "Properties and mutation checks",
+      "evidence": "Adversarial properties, relevant killed faults and exposure witnesses",
+      "milestone": "M1/M4/M5",
+      "status": "not_run"
+    },
+    {
+      "id": "G3",
+      "title": "Provenance and temporal integrity",
+      "evidence": "Immutable lineage, qualified books and future-mutation immunity",
+      "milestone": "M2",
+      "status": "not_run"
+    },
+    {
+      "id": "G4",
+      "title": "Out-of-sample predictive improvement",
+      "evidence": "Frozen endpoints, chronological comparisons and corrected inference",
+      "milestone": "M6",
+      "status": "not_run"
+    },
+    {
+      "id": "G5",
+      "title": "Robustness and replication",
+      "evidence": "Independent periods/regimes plus declared independent replication",
+      "milestone": "M6",
+      "status": "not_run"
+    },
+    {
+      "id": "G6",
+      "title": "Positive executable net expectancy",
+      "evidence": "Frozen base/adverse costs, positive primary lower confidence bound and risk limits",
+      "milestone": "M7",
+      "status": "not_run"
+    },
+    {
+      "id": "G7",
+      "title": "Replay/live feature consistency",
+      "evidence": "Same causal feature contract over qualified live capture and replay",
+      "milestone": "M8",
+      "status": "not_run"
+    },
+    {
+      "id": "G8",
+      "title": "Prospective paper evidence",
+      "evidence": "Frozen prospective evaluation, calibration/economics and independent review",
+      "milestone": "M8",
+      "status": "not_run"
+    }
+  ]
+}

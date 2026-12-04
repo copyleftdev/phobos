@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "file": "fixtures/manifest-valid.json",
+      "schema": "schemas/manifest.schema.json",
+      "valid": true
+    },
+    {
+      "file": "fixtures/manifest-missing-policy.json",
+      "schema": "schemas/manifest.schema.json",
+      "valid": false
+    },
+    {
+      "file": "fixtures/manifest-unknown-field.json",
+      "schema": "schemas/manifest.schema.json",
+      "valid": false
+    },
+    {
+      "file": "fixtures/forecast-valid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": true
+    },
+    {
+      "file": "fixtures/forecast-probability-invalid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": false
+    },
+    {
+      "file": "fixtures/forecast-posterior-invalid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": false
+    },
+    {
+      "file": "fixtures/forecast-interval-invalid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": false
+    },
+    {
+      "file": "fixtures/forecast-abstain-valid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": true
+    },
+    {
+      "file": "fixtures/forecast-abstain-invalid.json",
+      "schema": "schemas/forecast.schema.json",
+      "valid": false
+    }
+  ]
+}

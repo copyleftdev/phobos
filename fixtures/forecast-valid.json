@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "instrument": "EXAMPLE-BTC-PERP",
+  "venue": "EXAMPLE",
+  "target_spec_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "decision_time_ns": 100,
+  "horizon_ns": 300000000000,
+  "evidence": [
+    {
+      "id": "fake-evidence",
+      "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "kind": "estimate",
+  "probability": 0.6,
+  "uncertainty": {
+    "lower": 0.4,
+    "upper": 0.8,
+    "method": "EXAMPLE"
+  },
+  "regime_probabilities": [
+    {
+      "state": "neutral",
+      "probability": 0.7
+    },
+    {
+      "state": "panic",
+      "probability": 0.3
+    }
+  ],
+  "max_input_age_ns": 5,
+  "validity_scope": "Shape example only; no qualified result",
+  "ood_status": "unassessed",
+  "economic_status": "unqualified"
+}

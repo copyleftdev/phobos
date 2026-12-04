@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0",
+  "instrument": "EXAMPLE-BTC-PERP",
+  "venue": "EXAMPLE",
+  "target_spec_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "decision_time_ns": 100,
+  "horizon_ns": 300000000000,
+  "evidence": [
+    {
+      "id": "fake-evidence",
+      "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "kind": "abstention",
+  "reasons": [],
+  "detail": "Invalid empty reason list."
+}

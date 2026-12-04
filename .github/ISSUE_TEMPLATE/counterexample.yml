@@ -1,0 +1,23 @@
+name: Counterexample or integrity defect
+description: Preserve a failing case and its qualification impact.
+title: "[Counterexample] "
+labels: ["kind:defect", "evidence:required"]
+body:
+  - type: textarea
+    id: invariant
+    attributes:
+      label: Affected requirement, invariant and qualification scope
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction, input identity, environment and expected versus observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Downstream evidence invalidated or needing review
+    validations:
+      required: true

@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "experiment_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "hypothesis_id": {
+      "enum": [
+        "H001",
+        "H002",
+        "H003",
+        "H004",
+        "H005",
+        "H006",
+        "H007",
+        "H008",
+        "H009",
+        "H010"
+      ]
+    },
+    "protocol_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "git_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "source_tree_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "cargo_lock_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "environment": {
+      "type": "object",
+      "properties": {
+        "compiler": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "backend": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "simd": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "fp_contraction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "reduction_order": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "thread_policy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        },
+        "prng": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      },
+      "required": [
+        "compiler",
+        "target",
+        "backend",
+        "simd",
+        "fp_contraction",
+        "reduction_order",
+        "thread_policy",
+        "prng"
+      ],
+      "additionalProperties": false
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "id",
+          "digest"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "feature_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "model_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "parameter_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "execution_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "seed": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    },
+    "clock_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "acceptance_policy_hash": {
+      "type": "string",
+      "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "digest": {
+            "type": "string",
+            "pattern": "^(sha256|blake3):[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "id",
+          "digest"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 10000
+    },
+    "mode": {
+      "enum": [
+        "historical",
+        "synthetic",
+        "hybrid",
+        "prospective_paper"
+      ]
+    },
+    "determinism_level": {
+      "enum": [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "hypothesis_id",
+    "protocol_hash",
+    "git_commit",
+    "source_tree_hash",
+    "cargo_lock_hash",
+    "environment",
+    "datasets",
+    "feature_hash",
+    "model_hash",
+    "parameter_hash",
+    "execution_hash",
+    "seed",
+    "clock_hash",
+    "acceptance_policy_hash",
+    "outputs",
+    "mode",
+    "determinism_level"
+  ],
+  "additionalProperties": false
+}
