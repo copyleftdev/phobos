@@ -51,3 +51,29 @@ research decisions. A reconciliation audit reads GitHub and compares membership 
 Source/API references: [Projects API](https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-api-to-manage-projects),
 [sub-issues](https://docs.github.com/en/rest/issues/sub-issues), and
 [issue dependencies](https://docs.github.com/en/rest/issues/issue-dependencies).
+
+## Published workspace and maintenance commands
+
+- Repository: https://github.com/copyleftdev/phobos
+- Project: https://github.com/users/copyleftdev/projects/7
+- Issue/milestone/node identities: `state.json`
+- Publication decision: `docs/decisions/adr/0002-public-github-execution-map.md`
+
+```sh
+make check github-check                  # local, no remote writes
+python3 tools/github_render.py           # regenerate reviewable issue body drafts
+python3 tools/github_audit.py            # read-only remote drift audit
+python3 tools/github_admin.py setup      # create missing planned labels/milestones
+python3 tools/github_project.py setup    # reconcile Project configuration and saved views
+python3 tools/github_project.py populate # add planned issues and set traceability fields
+python3 tools/github_project.py relationships # add missing native parent/blocker links
+```
+
+Project population preserves existing Status and Research evidence values. Plan-owned priority,
+kind, area and traceability fields are reconciled from the plan. Relationship reconciliation adds
+missing planned links; unexpected links are reported by the audit, not silently deleted. Scripts
+never close issues or advance scientific gates. New issue creation is a separate explicit step;
+retain the `phobos-plan:KEY` marker and record the returned issue identity before reconciliation.
+
+The roadmap is intentionally unscheduled: no dates were inferred from milestone numbers. Gate and
+hypothesis issues need an explicit scoped disposition, including negative or inconclusive results.

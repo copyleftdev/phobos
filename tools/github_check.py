@@ -36,5 +36,16 @@ def check():
     for key in keys:visit(key)
     for prefix,count in [('H',10),('G',9),('OQ-',12)]:
         if sum(i['key'].startswith(prefix) for i in items)!=count:raise ValueError('Registry coverage '+prefix)
+    statepath=ROOT/'plans/github/state.json'
+    if statepath.exists():
+        state=json.loads(statepath.read_text())
+        if state['repository']!=plan['repository']:raise ValueError('Remote state repository drift')
+        if not set(keys)<=set(state['issues']):raise ValueError('Missing remote issue identities')
+        numbers=[state['issues'][key]['number'] for key in keys]
+        if len(numbers)!=len(set(numbers)):raise ValueError('Duplicate remote issue number')
+        for key in keys:
+            issue=state['issues'][key]
+            if issue['url']!=f'https://github.com/{plan["repository"]}/issues/{issue["number"]}':
+                raise ValueError('Remote issue URL mismatch')
     print(f'GitHub alignment PASS: {len(items)} issues, {len(milestones)} milestones, {len(owned)} uniquely owned requirements; acyclic dependencies')
 if __name__=='__main__':check()

@@ -8,3 +8,7 @@ check: quick
 .PHONY: github-check
 github-check:
 	python3 tools/github_check.py
+
+.PHONY: github-audit
+github-audit:
+	python3 tools/github_audit.py

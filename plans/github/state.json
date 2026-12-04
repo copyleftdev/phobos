@@ -1,0 +1,882 @@
+{
+  "repository": "copyleftdev/phobos",
+  "milestones": {
+    "M0": {
+      "number": 1,
+      "title": "M0 — Research constitution",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/1"
+    },
+    "M1": {
+      "number": 2,
+      "title": "M1 — Qualified kernel",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/2"
+    },
+    "M2": {
+      "number": 3,
+      "title": "M2 — Data",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/3"
+    },
+    "M3": {
+      "number": 4,
+      "title": "M3 — Microstructure",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/4"
+    },
+    "M4": {
+      "number": 5,
+      "title": "M4 — Behavioral/stochastic",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/5"
+    },
+    "M5": {
+      "number": 6,
+      "title": "M5 — Deterministic universes",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/6"
+    },
+    "M6": {
+      "number": 7,
+      "title": "M6 — Empirical testing",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/7"
+    },
+    "M7": {
+      "number": 8,
+      "title": "M7 — Economic qualification",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/8"
+    },
+    "M8": {
+      "number": 9,
+      "title": "M8 — Prospective evaluation",
+      "html_url": "https://github.com/copyleftdev/phobos/milestone/9"
+    }
+  },
+  "issues": {
+    "M0": {
+      "number": 1,
+      "id": 6796375764,
+      "url": "https://github.com/copyleftdev/phobos/issues/1",
+      "node_id": "I_kwDOWG_6SM8AAAABlRh21A",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7J8",
+      "project_initialized": true
+    },
+    "M1": {
+      "number": 2,
+      "id": 6796377999,
+      "url": "https://github.com/copyleftdev/phobos/issues/2",
+      "node_id": "I_kwDOWG_6SM8AAAABlRh_jw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7L6",
+      "project_initialized": true
+    },
+    "M2": {
+      "number": 3,
+      "id": 6796378425,
+      "url": "https://github.com/copyleftdev/phobos/issues/3",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiBOQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7OI",
+      "project_initialized": true
+    },
+    "M3": {
+      "number": 4,
+      "id": 6796378929,
+      "url": "https://github.com/copyleftdev/phobos/issues/4",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiDMQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7Pq",
+      "project_initialized": true
+    },
+    "M4": {
+      "number": 5,
+      "id": 6796379457,
+      "url": "https://github.com/copyleftdev/phobos/issues/5",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiFQQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7RL",
+      "project_initialized": true
+    },
+    "M5": {
+      "number": 6,
+      "id": 6796379918,
+      "url": "https://github.com/copyleftdev/phobos/issues/6",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiHDg",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7S4",
+      "project_initialized": true
+    },
+    "M6": {
+      "number": 7,
+      "id": 6796380403,
+      "url": "https://github.com/copyleftdev/phobos/issues/7",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiI8w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7Up",
+      "project_initialized": true
+    },
+    "M7": {
+      "number": 8,
+      "id": 6796380909,
+      "url": "https://github.com/copyleftdev/phobos/issues/8",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiK7Q",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7Wm",
+      "project_initialized": true
+    },
+    "M8": {
+      "number": 9,
+      "id": 6796381411,
+      "url": "https://github.com/copyleftdev/phobos/issues/9",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiM4w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7Yr",
+      "project_initialized": true
+    },
+    "W01": {
+      "number": 10,
+      "id": 6796382021,
+      "url": "https://github.com/copyleftdev/phobos/issues/10",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiPRQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7ay",
+      "project_initialized": true
+    },
+    "W02": {
+      "number": 11,
+      "id": 6796382532,
+      "url": "https://github.com/copyleftdev/phobos/issues/11",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiRRA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7cj",
+      "project_initialized": true
+    },
+    "W03": {
+      "number": 12,
+      "id": 6796382986,
+      "url": "https://github.com/copyleftdev/phobos/issues/12",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiTCg",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7ek",
+      "project_initialized": true
+    },
+    "W04": {
+      "number": 13,
+      "id": 6796383488,
+      "url": "https://github.com/copyleftdev/phobos/issues/13",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiVAA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7gn",
+      "project_initialized": true
+    },
+    "W05": {
+      "number": 14,
+      "id": 6796383968,
+      "url": "https://github.com/copyleftdev/phobos/issues/14",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiW4A",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7iQ",
+      "project_initialized": true
+    },
+    "W06": {
+      "number": 15,
+      "id": 6796384528,
+      "url": "https://github.com/copyleftdev/phobos/issues/15",
+      "node_id": "I_kwDOWG_6SM8AAAABlRiZEA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7jS",
+      "project_initialized": true
+    },
+    "W07": {
+      "number": 16,
+      "id": 6796385087,
+      "url": "https://github.com/copyleftdev/phobos/issues/16",
+      "node_id": "I_kwDOWG_6SM8AAAABlRibPw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7kr",
+      "project_initialized": true
+    },
+    "W08": {
+      "number": 17,
+      "id": 6796385502,
+      "url": "https://github.com/copyleftdev/phobos/issues/17",
+      "node_id": "I_kwDOWG_6SM8AAAABlRic3g",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7mL",
+      "project_initialized": true
+    },
+    "W09": {
+      "number": 18,
+      "id": 6796386167,
+      "url": "https://github.com/copyleftdev/phobos/issues/18",
+      "node_id": "I_kwDOWG_6SM8AAAABlRifdw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7ne",
+      "project_initialized": true
+    },
+    "W10": {
+      "number": 19,
+      "id": 6796386780,
+      "url": "https://github.com/copyleftdev/phobos/issues/19",
+      "node_id": "I_kwDOWG_6SM8AAAABlRih3A",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7pI",
+      "project_initialized": true
+    },
+    "W11": {
+      "number": 20,
+      "id": 6796387312,
+      "url": "https://github.com/copyleftdev/phobos/issues/20",
+      "node_id": "I_kwDOWG_6SM8AAAABlRij8A",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7qe",
+      "project_initialized": true
+    },
+    "W12": {
+      "number": 21,
+      "id": 6796387777,
+      "url": "https://github.com/copyleftdev/phobos/issues/21",
+      "node_id": "I_kwDOWG_6SM8AAAABlRilwQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7sA",
+      "project_initialized": true
+    },
+    "W13": {
+      "number": 22,
+      "id": 6796393215,
+      "url": "https://github.com/copyleftdev/phobos/issues/22",
+      "node_id": "I_kwDOWG_6SM8AAAABlRi6_w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7tP",
+      "project_initialized": true
+    },
+    "W14": {
+      "number": 23,
+      "id": 6796393727,
+      "url": "https://github.com/copyleftdev/phobos/issues/23",
+      "node_id": "I_kwDOWG_6SM8AAAABlRi8_w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7u6",
+      "project_initialized": true
+    },
+    "W15": {
+      "number": 24,
+      "id": 6796394157,
+      "url": "https://github.com/copyleftdev/phobos/issues/24",
+      "node_id": "I_kwDOWG_6SM8AAAABlRi-rQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7wm",
+      "project_initialized": true
+    },
+    "W16": {
+      "number": 25,
+      "id": 6796394648,
+      "url": "https://github.com/copyleftdev/phobos/issues/25",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjAmA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7yN",
+      "project_initialized": true
+    },
+    "W17": {
+      "number": 26,
+      "id": 6796395054,
+      "url": "https://github.com/copyleftdev/phobos/issues/26",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjCLg",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7z8",
+      "project_initialized": true
+    },
+    "W18": {
+      "number": 27,
+      "id": 6796395481,
+      "url": "https://github.com/copyleftdev/phobos/issues/27",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjD2Q",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn71Y",
+      "project_initialized": true
+    },
+    "W19": {
+      "number": 28,
+      "id": 6796395891,
+      "url": "https://github.com/copyleftdev/phobos/issues/28",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjFcw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn73N",
+      "project_initialized": true
+    },
+    "W20": {
+      "number": 29,
+      "id": 6796396394,
+      "url": "https://github.com/copyleftdev/phobos/issues/29",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjHag",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn74o",
+      "project_initialized": true
+    },
+    "W21": {
+      "number": 30,
+      "id": 6796396917,
+      "url": "https://github.com/copyleftdev/phobos/issues/30",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjJdQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn76G",
+      "project_initialized": true
+    },
+    "OQ-01": {
+      "number": 31,
+      "id": 6796397389,
+      "url": "https://github.com/copyleftdev/phobos/issues/31",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjLTQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn77d",
+      "project_initialized": true
+    },
+    "OQ-02": {
+      "number": 32,
+      "id": 6796397902,
+      "url": "https://github.com/copyleftdev/phobos/issues/32",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjNTg",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn79I",
+      "project_initialized": true
+    },
+    "OQ-03": {
+      "number": 33,
+      "id": 6796398442,
+      "url": "https://github.com/copyleftdev/phobos/issues/33",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjPag",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn7-f",
+      "project_initialized": true
+    },
+    "OQ-04": {
+      "number": 34,
+      "id": 6796398887,
+      "url": "https://github.com/copyleftdev/phobos/issues/34",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjRJw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8AG",
+      "project_initialized": true
+    },
+    "OQ-05": {
+      "number": 35,
+      "id": 6796399381,
+      "url": "https://github.com/copyleftdev/phobos/issues/35",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjTFQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Br",
+      "project_initialized": true
+    },
+    "OQ-06": {
+      "number": 36,
+      "id": 6796399863,
+      "url": "https://github.com/copyleftdev/phobos/issues/36",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjU9w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8DI",
+      "project_initialized": true
+    },
+    "OQ-07": {
+      "number": 37,
+      "id": 6796400404,
+      "url": "https://github.com/copyleftdev/phobos/issues/37",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjXFA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8El",
+      "project_initialized": true
+    },
+    "OQ-08": {
+      "number": 38,
+      "id": 6796400798,
+      "url": "https://github.com/copyleftdev/phobos/issues/38",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjYng",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Fx",
+      "project_initialized": true
+    },
+    "OQ-09": {
+      "number": 39,
+      "id": 6796401232,
+      "url": "https://github.com/copyleftdev/phobos/issues/39",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjaUA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8G2",
+      "project_initialized": true
+    },
+    "OQ-10": {
+      "number": 40,
+      "id": 6796401757,
+      "url": "https://github.com/copyleftdev/phobos/issues/40",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjcXQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8I0",
+      "project_initialized": true
+    },
+    "OQ-11": {
+      "number": 41,
+      "id": 6796402340,
+      "url": "https://github.com/copyleftdev/phobos/issues/41",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjepA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8K7",
+      "project_initialized": true
+    },
+    "OQ-12": {
+      "number": 42,
+      "id": 6796407219,
+      "url": "https://github.com/copyleftdev/phobos/issues/42",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjxsw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Ms",
+      "project_initialized": true
+    },
+    "G0": {
+      "number": 43,
+      "id": 6796407628,
+      "url": "https://github.com/copyleftdev/phobos/issues/43",
+      "node_id": "I_kwDOWG_6SM8AAAABlRjzTA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Oa",
+      "project_initialized": true
+    },
+    "G1": {
+      "number": 44,
+      "id": 6796408164,
+      "url": "https://github.com/copyleftdev/phobos/issues/44",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj1ZA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Pz",
+      "project_initialized": true
+    },
+    "G2": {
+      "number": 45,
+      "id": 6796408725,
+      "url": "https://github.com/copyleftdev/phobos/issues/45",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj3lQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Rh",
+      "project_initialized": true
+    },
+    "G3": {
+      "number": 46,
+      "id": 6796409181,
+      "url": "https://github.com/copyleftdev/phobos/issues/46",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj5XQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8S9",
+      "project_initialized": true
+    },
+    "G4": {
+      "number": 47,
+      "id": 6796409728,
+      "url": "https://github.com/copyleftdev/phobos/issues/47",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj7gA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8UT",
+      "project_initialized": true
+    },
+    "G5": {
+      "number": 48,
+      "id": 6796410192,
+      "url": "https://github.com/copyleftdev/phobos/issues/48",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj9UA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8WD",
+      "project_initialized": true
+    },
+    "G6": {
+      "number": 49,
+      "id": 6796410749,
+      "url": "https://github.com/copyleftdev/phobos/issues/49",
+      "node_id": "I_kwDOWG_6SM8AAAABlRj_fQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8Xr",
+      "project_initialized": true
+    },
+    "G7": {
+      "number": 50,
+      "id": 6796411242,
+      "url": "https://github.com/copyleftdev/phobos/issues/50",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkBag",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8ZK",
+      "project_initialized": true
+    },
+    "G8": {
+      "number": 51,
+      "id": 6796411584,
+      "url": "https://github.com/copyleftdev/phobos/issues/51",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkCwA",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8aj",
+      "project_initialized": true
+    },
+    "H001": {
+      "number": 52,
+      "id": 6796412062,
+      "url": "https://github.com/copyleftdev/phobos/issues/52",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkEng",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8cG",
+      "project_initialized": true
+    },
+    "H002": {
+      "number": 53,
+      "id": 6796412635,
+      "url": "https://github.com/copyleftdev/phobos/issues/53",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkG2w",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8dx",
+      "project_initialized": true
+    },
+    "H003": {
+      "number": 54,
+      "id": 6796413086,
+      "url": "https://github.com/copyleftdev/phobos/issues/54",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkIng",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8fF",
+      "project_initialized": true
+    },
+    "H004": {
+      "number": 55,
+      "id": 6796413609,
+      "url": "https://github.com/copyleftdev/phobos/issues/55",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkKqQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8gu",
+      "project_initialized": true
+    },
+    "H005": {
+      "number": 56,
+      "id": 6796414125,
+      "url": "https://github.com/copyleftdev/phobos/issues/56",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkMrQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8iO",
+      "project_initialized": true
+    },
+    "H006": {
+      "number": 57,
+      "id": 6796414601,
+      "url": "https://github.com/copyleftdev/phobos/issues/57",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkOiQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8kI",
+      "project_initialized": true
+    },
+    "H007": {
+      "number": 58,
+      "id": 6796415097,
+      "url": "https://github.com/copyleftdev/phobos/issues/58",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkQeQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8lk",
+      "project_initialized": true
+    },
+    "H008": {
+      "number": 59,
+      "id": 6796415678,
+      "url": "https://github.com/copyleftdev/phobos/issues/59",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkSvg",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8m_",
+      "project_initialized": true
+    },
+    "H009": {
+      "number": 60,
+      "id": 6796416055,
+      "url": "https://github.com/copyleftdev/phobos/issues/60",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkUNw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8ox",
+      "project_initialized": true
+    },
+    "H010": {
+      "number": 61,
+      "id": 6796416567,
+      "url": "https://github.com/copyleftdev/phobos/issues/61",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkWNw",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8qJ",
+      "project_initialized": true
+    },
+    "EXP-001": {
+      "number": 62,
+      "id": 6796417037,
+      "url": "https://github.com/copyleftdev/phobos/issues/62",
+      "node_id": "I_kwDOWG_6SM8AAAABlRkYDQ",
+      "project_item_id": "PVTI_lAHNLhbOAbp6JM4Tn8rW",
+      "project_initialized": true
+    }
+  },
+  "project": {
+    "id": "PVT_kwHNLhbOAbp6JA",
+    "number": 7,
+    "url": "https://github.com/users/copyleftdev/projects/7",
+    "fields": {
+      "Title": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9p",
+        "name": "Title",
+        "dataType": "TITLE"
+      },
+      "Assignees": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9q",
+        "name": "Assignees",
+        "dataType": "ASSIGNEES"
+      },
+      "Status": {
+        "id": "PVTSSF_lAHNLhbOAbp6JM4bKz9r",
+        "name": "Status",
+        "options": [
+          {
+            "id": "f2eab667",
+            "name": "Backlog",
+            "color": "GRAY",
+            "description": "Backlog"
+          },
+          {
+            "id": "a64421c9",
+            "name": "Ready",
+            "color": "BLUE",
+            "description": "Ready"
+          },
+          {
+            "id": "dbaf4896",
+            "name": "In progress",
+            "color": "YELLOW",
+            "description": "In progress"
+          },
+          {
+            "id": "15eb173c",
+            "name": "In review",
+            "color": "PURPLE",
+            "description": "In review"
+          },
+          {
+            "id": "629d4342",
+            "name": "Blocked",
+            "color": "RED",
+            "description": "Blocked"
+          },
+          {
+            "id": "98236657",
+            "name": "Done",
+            "color": "GREEN",
+            "description": "Done"
+          }
+        ]
+      },
+      "Labels": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9s",
+        "name": "Labels",
+        "dataType": "LABELS"
+      },
+      "Linked pull requests": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9t",
+        "name": "Linked pull requests",
+        "dataType": "LINKED_PULL_REQUESTS"
+      },
+      "Milestone": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9u",
+        "name": "Milestone",
+        "dataType": "MILESTONE"
+      },
+      "Repository": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9v",
+        "name": "Repository",
+        "dataType": "REPOSITORY"
+      },
+      "Reviewers": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9x",
+        "name": "Reviewers",
+        "dataType": "REVIEWERS"
+      },
+      "Parent issue": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9y",
+        "name": "Parent issue",
+        "dataType": "PARENT_ISSUE"
+      },
+      "Sub-issues progress": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz9z",
+        "name": "Sub-issues progress",
+        "dataType": "SUB_ISSUES_PROGRESS"
+      },
+      "Created": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz90",
+        "name": "Created",
+        "dataType": "CREATED"
+      },
+      "Updated": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz91",
+        "name": "Updated",
+        "dataType": "UPDATED"
+      },
+      "Closed": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bKz92",
+        "name": "Closed",
+        "dataType": "CLOSED"
+      },
+      "Priority": {
+        "id": "PVTSSF_lAHNLhbOAbp6JM4bK0dM",
+        "name": "Priority",
+        "options": [
+          {
+            "id": "36334445",
+            "name": "P0",
+            "color": "GRAY",
+            "description": "P0"
+          },
+          {
+            "id": "15a374e3",
+            "name": "P1",
+            "color": "BLUE",
+            "description": "P1"
+          },
+          {
+            "id": "3257df2d",
+            "name": "P2",
+            "color": "YELLOW",
+            "description": "P2"
+          },
+          {
+            "id": "fd632321",
+            "name": "P3",
+            "color": "PURPLE",
+            "description": "P3"
+          }
+        ]
+      },
+      "Work kind": {
+        "id": "PVTSSF_lAHNLhbOAbp6JM4bK0dN",
+        "name": "Work kind",
+        "options": [
+          {
+            "id": "c6e9fd77",
+            "name": "epic",
+            "color": "GRAY",
+            "description": "epic"
+          },
+          {
+            "id": "53b91bb6",
+            "name": "delivery",
+            "color": "BLUE",
+            "description": "delivery"
+          },
+          {
+            "id": "99aa2a90",
+            "name": "decision",
+            "color": "YELLOW",
+            "description": "decision"
+          },
+          {
+            "id": "9c14b0a3",
+            "name": "gate",
+            "color": "PURPLE",
+            "description": "gate"
+          },
+          {
+            "id": "cfcd25b9",
+            "name": "hypothesis",
+            "color": "RED",
+            "description": "hypothesis"
+          },
+          {
+            "id": "6a73ded0",
+            "name": "experiment",
+            "color": "GREEN",
+            "description": "experiment"
+          }
+        ]
+      },
+      "Research evidence": {
+        "id": "PVTSSF_lAHNLhbOAbp6JM4bK0dO",
+        "name": "Research evidence",
+        "options": [
+          {
+            "id": "829357a4",
+            "name": "Not assessed",
+            "color": "GRAY",
+            "description": "Not assessed"
+          },
+          {
+            "id": "77323307",
+            "name": "Blocked",
+            "color": "BLUE",
+            "description": "Blocked"
+          },
+          {
+            "id": "d2422329",
+            "name": "Under review",
+            "color": "YELLOW",
+            "description": "Under review"
+          },
+          {
+            "id": "14eab44d",
+            "name": "Passed",
+            "color": "PURPLE",
+            "description": "Passed"
+          },
+          {
+            "id": "dd4c33e2",
+            "name": "Failed",
+            "color": "RED",
+            "description": "Failed"
+          },
+          {
+            "id": "94b4ce96",
+            "name": "Inconclusive",
+            "color": "GREEN",
+            "description": "Inconclusive"
+          }
+        ]
+      },
+      "Area": {
+        "id": "PVTSSF_lAHNLhbOAbp6JM4bK0dP",
+        "name": "Area",
+        "options": [
+          {
+            "id": "d32119bf",
+            "name": "data",
+            "color": "GRAY",
+            "description": "data"
+          },
+          {
+            "id": "2f6d55c0",
+            "name": "execution",
+            "color": "BLUE",
+            "description": "execution"
+          },
+          {
+            "id": "294f5945",
+            "name": "governance",
+            "color": "YELLOW",
+            "description": "governance"
+          },
+          {
+            "id": "fd0ea7d4",
+            "name": "models",
+            "color": "PURPLE",
+            "description": "models"
+          },
+          {
+            "id": "7fb82487",
+            "name": "numerics",
+            "color": "RED",
+            "description": "numerics"
+          },
+          {
+            "id": "f5efc7cb",
+            "name": "research",
+            "color": "GREEN",
+            "description": "research"
+          },
+          {
+            "id": "924ad506",
+            "name": "simulation",
+            "color": "GRAY",
+            "description": "simulation"
+          },
+          {
+            "id": "dfafae5a",
+            "name": "validation",
+            "color": "BLUE",
+            "description": "validation"
+          }
+        ]
+      },
+      "Spec key": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bK0dQ",
+        "name": "Spec key",
+        "dataType": "TEXT"
+      },
+      "Requirements": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bK0df",
+        "name": "Requirements",
+        "dataType": "TEXT"
+      },
+      "Gates": {
+        "id": "PVTF_lAHNLhbOAbp6JM4bK0dl",
+        "name": "Gates",
+        "dataType": "TEXT"
+      }
+    },
+    "views": [
+      {
+        "id": "PVTV_lAHNLhbOAbp6JM4DN6FH",
+        "name": "All work",
+        "number": 1,
+        "layout": "TABLE_LAYOUT",
+        "filter": null
+      },
+      {
+        "id": "PVTV_lAHNLhbOAbp6JM4DN6JI",
+        "name": "Delivery",
+        "number": 2,
+        "layout": "BOARD_LAYOUT",
+        "filter": "label:kind:delivery"
+      },
+      {
+        "id": "PVTV_lAHNLhbOAbp6JM4DN6JK",
+        "name": "Decisions",
+        "number": 3,
+        "layout": "TABLE_LAYOUT",
+        "filter": "label:kind:decision"
+      },
+      {
+        "id": "PVTV_lAHNLhbOAbp6JM4DN6JM",
+        "name": "Research evidence",
+        "number": 4,
+        "layout": "TABLE_LAYOUT",
+        "filter": "label:kind:gate,kind:hypothesis,kind:experiment"
+      },
+      {
+        "id": "PVTV_lAHNLhbOAbp6JM4DN6JQ",
+        "name": "Milestone roadmap",
+        "number": 5,
+        "layout": "ROADMAP_LAYOUT",
+        "filter": "label:kind:epic"
+      }
+    ]
+  },
+  "spec_commit": "972e48d441b3b695ed18af38905f895d31f65509",
+  "relationships": {
+    "parents": 53,
+    "dependencies": 86
+  }
+}

@@ -1241,7 +1241,9 @@
       ],
       "parent": "M0",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G0"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1268,7 +1270,9 @@
       ],
       "parent": "M1",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G1"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1293,7 +1297,9 @@
       ],
       "parent": "M1",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G2"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1320,7 +1326,9 @@
       ],
       "parent": "M2",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G3"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1346,7 +1354,9 @@
       ],
       "parent": "M6",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G4"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1371,7 +1381,9 @@
       ],
       "parent": "M6",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G5"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1396,7 +1408,9 @@
       ],
       "parent": "M7",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G6"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1421,7 +1435,9 @@
       ],
       "parent": "M8",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G7"
+      ],
       "initial_status": "Blocked"
     },
     {
@@ -1448,7 +1464,9 @@
       ],
       "parent": "M8",
       "priority": "P1",
-      "gates": [],
+      "gates": [
+        "G8"
+      ],
       "initial_status": "Blocked"
     },
     {

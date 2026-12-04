@@ -28,9 +28,12 @@ qualified mathematical kernel, empirical result or authorization for live tradin
 
 ## GitHub execution map
 
+[Project](https://github.com/users/copyleftdev/projects/7) · [Issues](https://github.com/copyleftdev/phobos/issues) · [Milestones](https://github.com/copyleftdev/phobos/milestones) · [CI](https://github.com/copyleftdev/phobos/actions/workflows/specification.yml)
+
 The [GitHub alignment plan](plans/github/README.md) maps the specification to milestone epics,
 delivery work, decisions, hypotheses, gate reviews and EXP-001. Every requirement has exactly one
-primary delivery issue. `make github-check` checks coverage and dependency integrity.
+primary delivery issue. See the [requirement-to-issue map](plans/github/TRACEABILITY.md) and
+[full backlog](plans/github/PREVIEW.md). `make github-check` checks coverage and dependency integrity.
 
 ## The contract
 
